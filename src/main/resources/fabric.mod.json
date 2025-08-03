@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "mob-games",
+  "version": "${version}",
+  "name": "mob-games",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/mob-games/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "tw.yhw.client.mobGamesDataGenerator"
+    ],
+    "client": [
+      "tw.yhw.client.mobGamesClient"
+    ],
+    "main": [
+      "tw.yhw.mobGames"
+    ]
+  },
+  "mixins": [
+    "mob-games.mixins.json",
+    {
+      "config": "mob-games.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
